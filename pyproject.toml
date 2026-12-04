@@ -1,7 +1,7 @@
 [project]
 name = "listing-ai"
 version = "0.1.0"
-description = "Add your description here"
+description = "AI product listing generator for Indian marketplaces (Amazon.in, Flipkart, Meesho)"
 readme = "README.md"
 authors = [
     { name = "Dheeraj Dashora", email = "dashora.dheeraj@gmail.com" }

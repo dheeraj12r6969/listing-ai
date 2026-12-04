@@ -1,2 +1,8 @@
+"""listing-ai: AI product listing generator for Indian marketplaces."""
+
+from listing_ai.main import cli
+
+
 def main() -> None:
-    print("Hello from listing-ai!")
+    """Called by the `listing-ai` command defined in pyproject.toml."""
+    raise SystemExit(cli())
